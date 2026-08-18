@@ -1,0 +1,366 @@
+"""Interface strings. English is the default; Persian is available from the
+Language menu. Chart text is independent of this and follows the data plus the
+chart-language setting."""
+from __future__ import annotations
+
+EN = {
+    "app.title": "Voronoi Studio",
+    "app.subtitle": "Weighted Voronoi treemaps",
+
+    "menu.language": "Language",
+    "menu.english": "English",
+    "menu.persian": "فارسی (Persian)",
+    "menu.help": "Help",
+    "menu.about": "About",
+    "menu.guide": "Quick guide",
+
+    "tb.open": "Open data",
+    "tb.open.tip": "Read items from an .xlsx or .csv file",
+    "tb.template": "Create template",
+    "tb.template.tip": "Write a starter Excel workbook you can fill in",
+    "tb.openproj": "Open project",
+    "tb.saveproj": "Save project",
+    "tb.saveproj.tip": "Store the data and every setting in one file",
+    "tb.rebuild": "Re-solve",
+    "tb.rebuild.tip": "Run the layout solver again",
+    "tb.export": "Export image",
+    "tb.export.tip": "Save as PNG, SVG or PDF",
+    "tb.preset": "Preset:",
+    "step.1": "1 · Chart type",
+    "step.2": "2 · Data",
+    "step.3": "3 · Titles",
+    "step.4": "4 · Appearance",
+    "step.5": "5 · 3D options",
+    "step.6": "6 · Export",
+    "f.charttype": "Chart",
+    "f.loadsample": "Load sample data for this chart",
+    "credit": "Developed by Masoud Shahryari Sarhadi",
+    "memorial.short": "In memory of Erfan Mazloum",
+    "menu.dedication": "Dedication",
+    "dedication.title": "In memory of Erfan Mazloum",
+    "dedication.body": (
+        "This software is dedicated to the memory of\n\n"
+        "Erfan Mazloum\n"
+        "\u0639\u0631\u0641\u0627\u0646 \u0645\u0638\u0644\u0648\u0645\n\n"
+        "MSc student in Mining Engineering\n"
+        "Amirkabir University of Technology (Tehran Polytechnic)\n\n"
+        "A colleague and a friend, lost in 2026.\n"
+        "May his memory be a blessing."),
+
+    "data.header": "Data — the value drives each cell's area",
+    "data.add": "Add row",
+    "data.remove": "Remove row",
+    "data.clear": "Clear all",
+    "data.hint": "Flag code: two letters such as CN, IR, RU. The second metric is used "
+                 "only in 3D mode with the height source set to \u201cSecond metric column\u201d.",
+    "col.group": "Group / region",
+    "col.name": "Name",
+    "col.value": "Value",
+    "col.iso": "Flag code",
+    "col.height": "Second metric",
+    "col.color": "Colour",
+    "col.name_fa": "Name (Persian)",
+    "col.group_fa": "Group (Persian)",
+
+    "tab.text": "Text",
+    "tab.layout": "Layout",
+    "tab.style": "Style",
+    "tab.3d": "3D",
+    "tab.output": "Output",
+
+    "f.title": "Title",
+    "f.subtitle": "Subtitle",
+    "f.highlight": "Highlight line",
+    "f.footer": "Footer / source",
+    "f.unit": "Unit under the lead figure",
+    "f.chartlang": "Numerals",
+    "f.itemlang": "Item names",
+    "f.rank": "Rank badges (1, 2, 3 …)",
+    "f.grouplabelstyle": "Group label style",
+    "f.grouplabelradius": "Group label distance",
+    "f.bgimage": "Background image",
+    "f.bgimage.pick": "Choose image…",
+    "f.bgimage.clear": "Remove image",
+    "f.bgalpha": "Background opacity",
+    "f.mergesmall": "Merge items under 0.5% into \u201cOther\u201d",
+    "f.compact": "Abbreviate large numbers",
+    "f.domain": "Frame shape",
+    "f.quality": "Layout accuracy",
+    "f.seed": "Random seed",
+    "f.seed.note": "Change the seed to reshuffle the arrangement. Cell areas stay exact.",
+    "f.theme": "Colour theme",
+    "f.mode": "Chart mode",
+    "f.flags": "Show flags",
+    "f.values": "Show values",
+    "f.shares": "Show percentage shares",
+    "f.grouplabels": "Group labels",
+    "f.leaders": "Leader lines for tiny cells",
+    "f.hero": "Oversized label on the largest cell",
+    "f.cellgap": "Gap between cells",
+    "f.groupgap": "Gap between groups",
+    "f.heightmode": "Height source",
+    "f.maxheight": "Maximum height",
+    "f.elevation": "Viewing angle",
+    "f.sideshade": "Wall shading",
+    "f.shadow": "Ground shadow",
+    "f.3dnote": "With \u201cSecond metric column\u201d the height is read from the "
+                "second-metric column, so one chart carries two variables at once: "
+                "area and height.",
+    "f.width": "Width (inches)",
+    "f.height": "Height (inches)",
+    "f.dpi": "Resolution (DPI)",
+    "f.savebtn": "Save output image",
+    "f.outnote": "PNG at 200 DPI suits Word and PowerPoint. Choose SVG or PDF for print "
+                 "or for further editing in Illustrator.",
+
+    "opt.fa_digits": "Persian numerals",
+    "opt.en_digits": "Latin numerals",
+    "opt.circle": "Circle",
+    "opt.rounded": "Rounded rectangle",
+    "opt.rect": "Rectangle",
+    "opt.hexagon": "Hexagon",
+    "opt.draft": "Draft (fast)",
+    "opt.normal": "Normal",
+    "opt.high": "High",
+    "opt.ultra": "Very high (slow)",
+    "opt.2d": "2D — editorial style",
+    "opt.3d": "3D — isometric extrusion",
+    "opt.uniform": "Uniform",
+    "opt.byvalue": "Proportional to value",
+    "opt.sqrt": "Square root of value (gentle)",
+    "opt.column": "Second metric column",
+    "opt.lang_auto": "As typed in the sheet",
+    "opt.lang_en": "English column",
+    "opt.lang_fa": "Persian column",
+    "opt.lang_both": "Both, stacked",
+    "opt.banner": "Straight banner",
+    "opt.arc": "Curved arc",
+
+    "st.ready": "Ready",
+    "st.solving": "Solving the layout…",
+    "st.solveerror": "Layout failed",
+    "st.saved": "Saved: {name}",
+    "st.projsaved": "Project saved",
+    "st.loaded": "{n} rows loaded from {name}",
+    "st.summary": "{n} items | total {total} | max area error {err}%",
+    "st.warn": "Check: {msg}",
+    "st.drawerror": "Drawing error: {err}",
+
+    "dlg.opendata": "Choose a data file",
+    "dlg.datafilter": "Data files (*.xlsx *.xls *.csv);;All files (*)",
+    "dlg.savetemplate": "Save template workbook",
+    "dlg.xlsxfilter": "Excel (*.xlsx)",
+    "dlg.openproj": "Open project",
+    "dlg.saveproj": "Save project",
+    "dlg.projfilter": "Project (*.json)",
+    "dlg.saveimage": "Save image",
+    "dlg.imagefilter": "PNG (*.png);;SVG (*.svg);;PDF (*.pdf);;JPEG (*.jpg)",
+    "dlg.done": "Done",
+    "dlg.error": "Error",
+    "dlg.warning": "Warning",
+    "dlg.readerror": "Could not read the file",
+    "dlg.saveerror": "Could not save",
+    "dlg.templatemade": "Template created. Fill it in, then load it with \u201cOpen data\u201d.",
+    "dlg.projloaded": "Project loaded. Check the side panel for its settings.",
+    "dlg.nochart": "No chart has been built yet.",
+    "dlg.langswitched": "Interface language changed. Restart is not needed.",
+    "dlg.newitem": "New item",
+    "dlg.pickimage": "Choose a background image",
+    "dlg.imagefiles": "Images (*.png *.jpg *.jpeg);;All files (*)",
+    "dlg.invalid": "The data cannot be drawn",
+    "dlg.merged": "{n} small items were merged into a single row.",
+
+    "about.body": "Voronoi Studio\n\nWeighted Voronoi treemaps with an isometric 3D mode.\n"
+                  "Cell areas are proportional to their values; the solver reports its own "
+                  "residual error in the status bar.\n\nBundled font: Vazirmatn (SIL OFL).",
+}
+
+FA = {
+    "app.title": "استودیوی نمودار وُرونوی",
+    "app.subtitle": "نمودار وُرونوی وزن‌دار",
+
+    "menu.language": "زبان",
+    "menu.english": "English",
+    "menu.persian": "فارسی",
+    "menu.help": "راهنما",
+    "menu.about": "درباره",
+    "menu.guide": "راهنمای سریع",
+
+    "tb.open": "باز کردن داده",
+    "tb.open.tip": "خواندن داده از فایل xlsx یا csv",
+    "tb.template": "ساخت فایل الگو",
+    "tb.template.tip": "یک فایل اکسل نمونه بساز",
+    "tb.openproj": "باز کردن پروژه",
+    "tb.saveproj": "ذخیره پروژه",
+    "tb.saveproj.tip": "ذخیره داده و همه تنظیمات در یک فایل",
+    "tb.rebuild": "حل دوباره",
+    "tb.rebuild.tip": "اجرای دوباره حل‌کننده چیدمان",
+    "tb.export": "خروجی تصویر",
+    "tb.export.tip": "ذخیره به صورت PNG، SVG یا PDF",
+    "tb.preset": "پیش‌تنظیم:",
+    "step.1": "۱ · نوع نمودار",
+    "step.2": "۲ · داده",
+    "step.3": "۳ · عنوان‌ها",
+    "step.4": "۴ · ظاهر",
+    "step.5": "۵ · تنظیمات سه‌بعدی",
+    "step.6": "۶ · خروجی",
+    "f.charttype": "نمودار",
+    "f.loadsample": "بارگذاری دادهٔ نمونهٔ این نمودار",
+    "credit": "Developed by Masoud Shahryari Sarhadi",
+    "memorial.short": "به یاد عرفان مظلوم",
+    "menu.dedication": "تقدیم به",
+    "dedication.title": "به یاد عرفان مظلوم",
+    "dedication.body": (
+        "این نرم‌افزار تقدیم می‌شود به یاد\n\n"
+        "عرفان مظلوم\n"
+        "Erfan Mazloum\n\n"
+        "دانشجوی کارشناسی ارشد مهندسی معدن\n"
+        "دانشگاه صنعتی امیرکبیر (پلی‌تکنیک تهران)\n\n"
+        "همکار و دوستی که امسال از دست رفت.\n"
+        "یادش گرامی."),
+
+    "data.header": "داده‌ها — مقدار، مساحت هر سلول را تعیین می‌کند",
+    "data.add": "افزودن ردیف",
+    "data.remove": "حذف ردیف",
+    "data.clear": "پاک کردن همه",
+    "data.hint": "کد پرچم: دو حرف انگلیسی مانند CN، IR، RU. شاخص دوم فقط در حالت سه‌بعدی و با "
+                 "منبع ارتفاع «ستون شاخص دوم» به کار می‌رود.",
+    "col.group": "گروه / منطقه",
+    "col.name": "نام",
+    "col.value": "مقدار",
+    "col.iso": "کد پرچم",
+    "col.height": "شاخص دوم",
+    "col.color": "رنگ",
+    "col.name_fa": "نام (فارسی)",
+    "col.group_fa": "گروه (فارسی)",
+
+    "tab.text": "متن",
+    "tab.layout": "چیدمان",
+    "tab.style": "ظاهر",
+    "tab.3d": "سه‌بعدی",
+    "tab.output": "خروجی",
+
+    "f.title": "عنوان",
+    "f.subtitle": "زیرعنوان",
+    "f.highlight": "خط تأکید",
+    "f.footer": "پانویس / منبع",
+    "f.unit": "واحد زیر عدد اصلی",
+    "f.chartlang": "نوع ارقام",
+    "f.itemlang": "نام آیتم‌ها",
+    "f.rank": "نشان رتبه (۱، ۲، ۳ …)",
+    "f.grouplabelstyle": "سبک برچسب گروه",
+    "f.grouplabelradius": "فاصله برچسب گروه",
+    "f.bgimage": "تصویر پس‌زمینه",
+    "f.bgimage.pick": "انتخاب تصویر…",
+    "f.bgimage.clear": "حذف تصویر",
+    "f.bgalpha": "شفافیت پس‌زمینه",
+    "f.mergesmall": "ادغام آیتم‌های زیر ۰٫۵٪ در ردیف «سایر»",
+    "f.compact": "خلاصه‌سازی اعداد بزرگ",
+    "f.domain": "شکل قاب",
+    "f.quality": "دقت چیدمان",
+    "f.seed": "بذر تصادفی",
+    "f.seed.note": "بذر را عوض کنید تا آرایش سلول‌ها تغییر کند؛ مساحت‌ها دقیق می‌مانند.",
+    "f.theme": "تم رنگی",
+    "f.mode": "نوع نمایش",
+    "f.flags": "نمایش پرچم",
+    "f.values": "نمایش عدد",
+    "f.shares": "نمایش درصد سهم",
+    "f.grouplabels": "برچسب گروه‌ها",
+    "f.leaders": "خط راهنما برای سلول‌های ریز",
+    "f.hero": "برچسب درشت برای بزرگ‌ترین سلول",
+    "f.cellgap": "فاصله سلول‌ها",
+    "f.groupgap": "فاصله گروه‌ها",
+    "f.heightmode": "منبع ارتفاع",
+    "f.maxheight": "بیشینه ارتفاع",
+    "f.elevation": "زاویه دید",
+    "f.sideshade": "تیرگی دیواره",
+    "f.shadow": "سایه زیر حجم",
+    "f.3dnote": "در حالت «ستون شاخص دوم»، ارتفاع از ستون شاخص دوم خوانده می‌شود؛ این‌طور یک "
+                "نمودار دو متغیر را هم‌زمان نشان می‌دهد: مساحت و ارتفاع.",
+    "f.width": "عرض (اینچ)",
+    "f.height": "ارتفاع (اینچ)",
+    "f.dpi": "کیفیت (DPI)",
+    "f.savebtn": "ذخیره تصویر خروجی",
+    "f.outnote": "برای ورد و پاورپوینت، PNG با DPI ۲۰۰ مناسب است. برای چاپ یا ویرایش در "
+                 "ایلاستریتور، SVG یا PDF بگیرید.",
+
+    "opt.fa_digits": "ارقام فارسی",
+    "opt.en_digits": "ارقام لاتین",
+    "opt.circle": "دایره",
+    "opt.rounded": "مستطیل گردگوشه",
+    "opt.rect": "مستطیل",
+    "opt.hexagon": "شش‌ضلعی",
+    "opt.draft": "پیش‌نویس (سریع)",
+    "opt.normal": "معمولی",
+    "opt.high": "بالا",
+    "opt.ultra": "بسیار بالا (کند)",
+    "opt.2d": "دوبعدی — سبک نشریات",
+    "opt.3d": "سه‌بعدی — برجسته ایزومتریک",
+    "opt.uniform": "یکنواخت",
+    "opt.byvalue": "متناسب با مقدار",
+    "opt.sqrt": "ریشه مقدار (ملایم)",
+    "opt.column": "ستون شاخص دوم",
+    "opt.lang_auto": "همان‌طور که در فایل است",
+    "opt.lang_en": "ستون انگلیسی",
+    "opt.lang_fa": "ستون فارسی",
+    "opt.lang_both": "هر دو، روی هم",
+    "opt.banner": "پلاک مستقیم",
+    "opt.arc": "کمان منحنی",
+
+    "st.ready": "آماده",
+    "st.solving": "در حال حل چیدمان…",
+    "st.solveerror": "خطا در محاسبه چیدمان",
+    "st.saved": "ذخیره شد: {name}",
+    "st.projsaved": "پروژه ذخیره شد",
+    "st.loaded": "{n} ردیف از {name} خوانده شد",
+    "st.summary": "{n} آیتم | جمع {total} | بیشینه خطای مساحت {err}٪",
+    "st.warn": "توجه: {msg}",
+    "st.drawerror": "خطا در رسم: {err}",
+
+    "dlg.opendata": "انتخاب فایل داده",
+    "dlg.datafilter": "فایل داده (*.xlsx *.xls *.csv);;همه فایل‌ها (*)",
+    "dlg.savetemplate": "ذخیره فایل الگو",
+    "dlg.xlsxfilter": "اکسل (*.xlsx)",
+    "dlg.openproj": "باز کردن پروژه",
+    "dlg.saveproj": "ذخیره پروژه",
+    "dlg.projfilter": "پروژه (*.json)",
+    "dlg.saveimage": "ذخیره تصویر",
+    "dlg.imagefilter": "PNG (*.png);;SVG (*.svg);;PDF (*.pdf);;JPEG (*.jpg)",
+    "dlg.done": "انجام شد",
+    "dlg.error": "خطا",
+    "dlg.warning": "هشدار",
+    "dlg.readerror": "خطا در خواندن فایل",
+    "dlg.saveerror": "خطا در ذخیره",
+    "dlg.templatemade": "فایل الگو ساخته شد. آن را پر کنید و با «باز کردن داده» بخوانید.",
+    "dlg.projloaded": "پروژه بازخوانی شد. تنظیمات آن را در پنل کناری ببینید.",
+    "dlg.nochart": "هنوز نموداری ساخته نشده است.",
+    "dlg.langswitched": "زبان رابط عوض شد. نیازی به اجرای دوباره نیست.",
+    "dlg.newitem": "آیتم جدید",
+    "dlg.pickimage": "انتخاب تصویر پس‌زمینه",
+    "dlg.imagefiles": "تصویر (*.png *.jpg *.jpeg);;همه فایل‌ها (*)",
+    "dlg.invalid": "این داده قابل رسم نیست",
+    "dlg.merged": "{n} آیتم کوچک در یک ردیف ادغام شدند.",
+
+    "about.body": "استودیوی نمودار وُرونوی\n\nنمودار وُرونوی وزن‌دار با حالت سه‌بعدی ایزومتریک.\n"
+                  "مساحت هر سلول متناسب با مقدار آن است و خطای باقیمانده حل‌کننده در نوار "
+                  "وضعیت گزارش می‌شود.\n\nقلم همراه: وزیرمتن (پروانه SIL OFL).",
+}
+
+LANGUAGES = {"en": EN, "fa": FA}
+
+
+class Translator:
+    def __init__(self, language: str = "en"):
+        self.language = language if language in LANGUAGES else "en"
+
+    def set_language(self, language: str) -> None:
+        if language in LANGUAGES:
+            self.language = language
+
+    @property
+    def is_rtl(self) -> bool:
+        return self.language == "fa"
+
+    def __call__(self, key: str, **kwargs) -> str:
+        text = LANGUAGES[self.language].get(key) or EN.get(key) or key
+        return text.format(**kwargs) if kwargs else text

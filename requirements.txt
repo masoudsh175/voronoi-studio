@@ -1,0 +1,15 @@
+# Voronoi Studio — کتابخانه‌های مورد نیاز
+PySide6-Essentials>=6.6
+matplotlib>=3.7
+numpy>=1.24
+shapely>=2.0
+pandas>=2.0
+openpyxl>=3.1
+arabic-reshaper>=3.0
+# python-bidi moved get_display in 0.5; both layouts are handled, and the
+# built-in shaper covers the case where neither installs cleanly.
+python-bidi>=0.4.2
+
+# development only
+pytest>=8.0
+pillow>=10.0

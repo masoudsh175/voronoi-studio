@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.venv-build/
+venv/
+
+# Build output
+build/
+dist/
+Output/
+*.spec.bak
+selftest-report.txt
+build-environment-report.txt
+*-Portable.zip
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# User work
+*.xlsx
+!samples/*.xlsx
+voronoi_project.json
+chart.png

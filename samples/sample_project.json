@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "config": {
+    "title": "تولید معدنی آنتیموان جهان",
+    "subtitle": "برآورد سال ۲۰۲۵ — تن محتوای فلز",
+    "highlight": "جمع جهانی ۱۱۰٬۰۰۰ تن",
+    "footer": "منبع: USGS Mineral Commodity Summaries 2026",
+    "unit": "تن در سال ۲۰۲۵",
+    "value_label": "مقدار",
+    "height_label": "شاخص دوم",
+    "domain": "circle",
+    "quality": "high",
+    "seed": 0,
+    "theme": "editorial",
+    "mode": "3d",
+    "show_flags": true,
+    "show_values": true,
+    "show_shares": false,
+    "show_group_labels": true,
+    "show_leaders": true,
+    "label_language": "fa",
+    "compact_numbers": false,
+    "hero_first": true,
+    "cell_gap": 1.6,
+    "group_gap": 3.4,
+    "elevation": 30.0,
+    "height_mode": "column",
+    "max_height": 26.0,
+    "side_shade": 0.72,
+    "show_shadow": true,
+    "width_in": 13.5,
+    "height_in": 9.5,
+    "dpi": 200
+  },
+  "items": [
+    {
+      "group": "آسیا",
+      "name": "چین",
+      "value": 40000.0,
+      "iso": "CN",
+      "height": 36.4,
+      "color": "",
+      "note": ""
+    },
+    {
+      "group": "آسیا",
+      "name": "تاجیکستان",
+      "value": 22000.0,
+      "iso": "TJ",
+      "height": 20.0,
+      "color": "",
+      "note": ""
+    },
+    {
+      "group": "آسیا",
+      "name": "میانمار",
+      "value": 4500.0,
+      "iso": "MM",
+      "height": 4.1,
+      "color": "",
+      "note": ""
+    },
+    {
+      "group": "روسیه و اوراسیا",
+      "name": "روسیه",
+      "value": 32000.0,
+      "iso": "RU",
+      "height": 29.1,
+      "color": "",
+      "note": ""
+    },
+    {
+      "group": "آمریکا",
+      "name": "بولیوی",
+      "value": 5000.0,
+      "iso": "BO",
+      "height": 4.5,
+      "color": "",
+      "note": ""
+    },
+    {
+      "group": "آمریکا",
+      "name": "مکزیک",
+      "value": 600.0,
+      "iso": "MX",
+      "height": 0.5,
+      "color": "",
+      "note": ""
+    },
+    {
+      "group": "خاورمیانه",
+      "name": "ترکیه",
+      "value": 3000.0,
+      "iso": "TR",
+      "height": 2.7,
+      "color": "",
+      "note": ""
+    },
+    {
+      "group": "خاورمیانه",
+      "name": "ایران",
+      "value": 90.0,
+      "iso": "IR",
+      "height": 0.1,
+      "color": "",
+      "note": ""
+    },
+    {
+      "group": "اقیانوسیه",
+      "name": "استرالیا",
+      "value": 1300.0,
+      "iso": "AU",
+      "height": 1.2,
+      "color": "",
+      "note": ""
+    }
+  ]
+}
